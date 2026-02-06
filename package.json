@@ -1,0 +1,29 @@
+{
+  "name": "land-sellers-ai",
+  "version": "1.0.0",
+  "description": "Land Sellers AI - Cash land buying lead capture website",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "migrate": "node server/migrations/run.js",
+    "test": "node --test server/tests/api.test.js"
+  },
+  "keywords": ["land", "real-estate", "lead-generation"],
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "nodemailer": "^6.9.16",
+    "validator": "^13.12.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
